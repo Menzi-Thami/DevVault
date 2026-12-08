@@ -44,7 +44,7 @@
     <!-- xunit 2.9.x + ArchUnitNET.xUnit is the proven pair; moving to xunit.v3 means switching the ArchUnitNET adapter too. -->
     <PackageVersion Include="TngTech.ArchUnitNET.xUnit" Version="0.13.5" />
     <PackageVersion Include="xunit" Version="2.9.3" />
-    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.1" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
   </ItemGroup>
   <ItemGroup Label="Transitive security pins">
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="9.0.21" />
